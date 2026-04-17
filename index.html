@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para a princesa do Altíssimo, Para minha princesa ANA ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Georgia', serif;
+background: linear-gradient(to right, #0a192f, #112240);
+color: #e6f1ff;
+padding: 30px 15px;
+}
+
+.container {
+max-width: 900px;
+margin: auto;
+padding: 30px;
+background: #020c1b;
+border-radius: 16px;
+box-shadow: 0 0 40px rgba(0,0,0,0.8);
+border: 1px solid rgba(100,255,218,0.2);
+}
+
+header {
+text-align: center;
+margin-bottom: 50px;
+}
+
+header h1 {
+font-family: 'Great Vibes', cursive;
+font-size: 3em;
+color: #64ffda;
+}
+
+header p {
+color: #8892b0;
+margin-top: 10px;
+}
+
+.qualidade {
+margin-bottom: 20px;
+padding: 15px;
+border-left: 3px solid #64ffda;
+background: rgba(17,34,64,0.6);
+border-radius: 8px;
+animation: fadeInUp 0.6s ease both;
+}
+
+.qualidade h2 {
+color: #64ffda;
+font-size: 1.2em;
+}
+
+.qualidade p {
+color: #ccd6f6;
+}
+
+.botao {
+display: block;
+margin: 40px auto;
+background: linear-gradient(135deg,#0a192f,#64ffda);
+color:#0a192f;
+padding:15px 30px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.carta {
+opacity:0;
+transition:1s;
+text-align:center;
+margin-top:20px;
+font-size:1.1em;
+line-height:1.6em;
+}
+
+.carta.aparecer {
+opacity:1;
+}
+
+@keyframes fadeInUp {
+from {opacity:0; transform:translateY(20px);}
+to {opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>Para a princesa do Altíssimo, Para minha princesa Ana </h1>
+<p>500 motivos que me fazem escolher você todos os dias</p>
+</header>
+
+<div id="lista"></div>
+
+<button class="botao" onclick="mostrarCarta()">Clique para ler minha carta</button>
+
+<div class="carta" id="carta">
+<p>
+Ana…
+Existe algo em você que não é comum, é propósito.
+A Bíblia diz em Provérbios 31 que a mulher virtuosa vale mais do que rubis… e eu entendo isso quando olho para você.
+
+Não é só sobre beleza, é sobre essência.
+Não é só sobre sentir, é sobre construir.
+
+Você carrega dentro de si algo raro: paz, firmeza e verdade.
+E isso, hoje, é mais valioso do que qualquer coisa superficial que o mundo oferece.
+
+Em um tempo onde tudo é rápido e descartável, você é escolha consciente.
+Você é daquelas que não passam… permanecem.
+E eu reconheço isso.
+
+Porque quando Deus faz algo com propósito…
+Ele não faz comum.
+
+Ele faz único.
+Como você. Minha princesa.
+
+❤️
+</p>
+</div>
+
+</div>
+
+<script>
+
+const motivosTexto = `
+1. Porque você não apareceu por acaso, você fez sentido.
+2. Porque sua presença trouxe paz sem precisar forçar nada.
+3. Porque você é leve, e isso hoje é raro.
+4. Porque você não joga, você é verdadeira.
+5. Porque com você eu não preciso ser outro, eu posso ser eu mesmo.
+6. Porque você transmite calma até no silêncio.
+7. Porque sua forma de ver a vida é limpa.
+8. Porque você não complica o que pode ser simples.
+9. Porque você tem essência, não personagem.
+10. Porque você é firme sem perder a delicadeza.
+
+11. Porque você não precisa de atenção, você naturalmente chama.
+12. Porque você sabe o seu valor sem precisar provar.
+13. Porque você tem presença, não ausência disfarçada.
+14. Porque você é constante, não instável.
+15. Porque você não se perde tentando agradar.
+16. Porque você respeita o que sente.
+17. Porque você não vive de aparência.
+18. Porque você é coerente com o que fala.
+19. Porque você é clara, e isso traz paz.
+20. Porque você não precisa competir com ninguém.
+
+21. Porque você é segura no seu jeito.
+22. Porque você não força conexão, ela acontece.
+23. Porque você tem profundidade.
+24. Porque você não é rasa.
+25. Porque você constrói, não confunde.
+26. Porque você transmite verdade no olhar.
+27. Porque você tem um silêncio que diz muito.
+28. Porque você não foge de quem você é.
+29. Porque você se posiciona sem agressividade.
+30. Porque você sabe quando falar e quando observar.
+
+31. Porque você não precisa de validação externa.
+32. Porque você é suficiente sendo você.
+33. Porque você não cria drama onde não existe.
+34. Porque você tem maturidade emocional.
+35. Porque você não reage por impulso.
+36. Porque você pensa antes de agir.
+37. Porque você respeita o tempo das coisas.
+38. Porque você não se desespera.
+39. Porque você transmite estabilidade.
+40. Porque você é alguém que soma.
+
+41. Porque você não invade, você respeita espaço.
+42. Porque você tem equilíbrio.
+43. Porque você não vive de extremos.
+44. Porque você é centrada.
+45. Porque você transmite segurança.
+46. Porque você não se perde em emoções passageiras.
+47. Porque você é firme nas suas decisões.
+48. Porque você não depende de aprovação.
+49. Porque você é autêntica.
+50. Porque você não copia ninguém.
+
+51. Porque você tem identidade própria.
+52. Porque você não precisa se provar melhor que ninguém.
+53. Porque você tem clareza.
+54. Porque você não confunde sentimento com carência.
+55. Porque você é decidida.
+56. Porque você não vive em dúvida constante.
+57. Porque você transmite verdade.
+58. Porque você não cria ilusão.
+59. Porque você é direta sem ser dura.
+60. Porque você é sensível com equilíbrio.
+
+61. Porque você entende o valor do silêncio.
+62. Porque você não precisa de excesso para ser notada.
+63. Porque você é simples no melhor sentido.
+64. Porque você é natural.
+65. Porque você não força nada.
+66. Porque você deixa as coisas fluírem.
+67. Porque você tem leveza na presença.
+68. Porque você não pesa o ambiente.
+69. Porque você traz paz.
+70. Porque você acalma.
+
+71. Porque você não complica relações.
+72. Porque você sabe construir.
+73. Porque você é parceria.
+74. Porque você soma energia boa.
+75. Porque você não cria conflitos desnecessários.
+76. Porque você sabe dialogar.
+77. Porque você escuta de verdade.
+78. Porque você não interrompe para vencer.
+79. Porque você entende para construir.
+80. Porque você respeita o outro.
+
+81. Porque você tem inteligência emocional.
+82. Porque você não reage no impulso.
+83. Porque você sabe se posicionar.
+84. Porque você não se diminui.
+85. Porque você não se exalta sem motivo.
+86. Porque você mantém equilíbrio.
+87. Porque você sabe quem é.
+88. Porque você não se perde tentando agradar.
+89. Porque você não se molda por pressão.
+90. Porque você permanece quem é.
+
+91. Porque você é rara nesse nível.
+92. Porque você não é comum.
+93. Porque você tem valor.
+94. Porque você sabe disso.
+95. Porque você não negocia sua essência.
+96. Porque você mantém sua identidade.
+97. Porque você não se perde em comparação.
+98. Porque você é segura.
+99. Porque você é estável.
+100. Porque você é paz.
+
+101. Porque você não entra em jogos emocionais.
+102. Porque você é direta.
+103. Porque você não cria confusão.
+104. Porque você resolve.
+105. Porque você constrói.
+106. Porque você mantém clareza.
+107. Porque você é sincera.
+108. Porque você não esconde intenções.
+109. Porque você é transparente.
+110. Porque você transmite confiança.
+
+111. Porque você não ilude.
+112. Porque você não manipula.
+113. Porque você é limpa no que sente.
+114. Porque você não cria expectativas falsas.
+115. Porque você é real.
+116. Porque você é honesta.
+117. Porque você respeita o outro.
+118. Porque você não usa sentimento como arma.
+119. Porque você cuida do que constrói.
+120. Porque você vale a pena.
+121. Porque você é constante.
+122. Porque você transmite paz.
+123. Porque você é clara.
+124. Porque você não complica o simples.
+125. Porque você é estável.
+126. Porque você não vive de extremos.
+127. Porque você mantém equilíbrio.
+128. Porque você sabe o que quer.
+129. Porque você não se perde fácil.
+130. Porque você tem direção.
+
+131. Porque você não se deixa levar por qualquer coisa.
+132. Porque você tem critério.
+133. Porque você sabe escolher.
+134. Porque você não aceita qualquer situação.
+135. Porque você tem valor.
+136. Porque você reconhece isso.
+137. Porque você não negocia sua essência.
+138. Porque você se respeita.
+139. Porque você se posiciona.
+140. Porque você mantém firmeza.
+
+141. Porque você não vive de aparência.
+142. Porque você é verdadeira.
+143. Porque você não cria personagem.
+144. Porque você é autêntica.
+145. Porque você não imita ninguém.
+146. Porque você é única.
+147. Porque você é original.
+148. Porque você tem identidade.
+149. Porque você não se perde em comparação.
+150. Porque você se sustenta.
+
+151. Porque você não depende de validação.
+152. Porque você se basta.
+153. Porque você é segura.
+154. Porque você confia em si.
+155. Porque você não precisa provar.
+156. Porque você simplesmente é.
+157. Porque isso já basta.
+158. Porque você transmite isso.
+159. Porque você sustenta isso.
+160. Porque você vive isso.
+
+161. Porque você não força sentimentos.
+162. Porque você respeita o tempo.
+163. Porque você entende processos.
+164. Porque você não acelera o que é real.
+165. Porque você constrói com calma.
+166. Porque você valoriza o que cresce certo.
+167. Porque você não vive de pressa.
+168. Porque você tem paciência.
+169. Porque você sabe esperar.
+170. Porque você entende o valor disso.
+
+171. Porque você não cria ilusões.
+172. Porque você vê a realidade.
+173. Porque você encara o que é.
+174. Porque você não foge.
+175. Porque você sustenta decisões.
+176. Porque você não volta atrás por fraqueza.
+177. Porque você mantém posição.
+178. Porque você tem firmeza.
+179. Porque você tem base.
+180. Porque você não oscila fácil.
+
+181. Porque você não entra em jogo emocional.
+182. Porque você não manipula.
+183. Porque você não testa.
+184. Porque você não confunde.
+185. Porque você é direta.
+186. Porque você é limpa no que sente.
+187. Porque você é honesta.
+188. Porque você é transparente.
+189. Porque você não esconde intenção.
+190. Porque você é clara.
+
+191. Porque você respeita o outro.
+192. Porque você sabe ouvir.
+193. Porque você não interrompe.
+194. Porque você entende antes de reagir.
+195. Porque você tem inteligência emocional.
+196. Porque você sabe lidar com situações.
+197. Porque você mantém controle.
+198. Porque você não explode.
+199. Porque você não se perde.
+200. Porque você permanece.
+
+201. Porque você constrói, não destrói.
+202. Porque você soma.
+203. Porque você agrega.
+204. Porque você fortalece.
+205. Porque você eleva.
+206. Porque você melhora o ambiente.
+207. Porque você traz leveza.
+208. Porque você não pesa.
+209. Porque você não drena.
+210. Porque você acrescenta.
+
+211. Porque você não cria conflito.
+212. Porque você resolve.
+213. Porque você dialoga.
+214. Porque você busca entendimento.
+215. Porque você não evita responsabilidade.
+216. Porque você assume.
+217. Porque você cresce.
+218. Porque você evolui.
+219. Porque você aprende.
+220. Porque você aplica.
+
+221. Porque você não repete erros por orgulho.
+222. Porque você reconhece.
+223. Porque você corrige.
+224. Porque você melhora.
+225. Porque você amadurece.
+226. Porque você se desenvolve.
+227. Porque você não para.
+228. Porque você continua.
+229. Porque você avança.
+230. Porque você constrói sua história.
+
+231. Porque você não depende de ninguém pra ser feliz.
+232. Porque você já é completa.
+233. Porque você se valoriza.
+234. Porque você se cuida.
+235. Porque você se protege.
+236. Porque você se honra.
+237. Porque você sabe quem é.
+238. Porque você não esquece isso.
+239. Porque você sustenta isso.
+240. Porque você vive isso.
+
+241. Porque você não aceita menos do que merece.
+242. Porque você tem padrão.
+243. Porque você tem nível.
+244. Porque você tem visão.
+245. Porque você pensa no futuro.
+246. Porque você age com propósito.
+247. Porque você não vive sem direção.
+248. Porque você tem clareza de vida.
+249. Porque você se posiciona diante disso.
+250. Porque você se mantém nisso.
+
+251. Porque você não se distrai fácil.
+252. Porque você mantém foco.
+253. Porque você tem disciplina.
+254. Porque você não se perde em qualquer coisa.
+255. Porque você prioriza o que importa.
+256. Porque você escolhe bem.
+257. Porque você decide com consciência.
+258. Porque você não vive no automático.
+259. Porque você tem presença.
+260. Porque você está consciente.
+
+261. Porque você sente de verdade.
+262. Porque você não é superficial.
+263. Porque você tem profundidade.
+264. Porque você vive o que sente.
+265. Porque você não finge.
+266. Porque você é sincera consigo.
+267. Porque você não se engana.
+268. Porque você se conhece.
+269. Porque você se entende.
+270. Porque você se aceita.
+
+271. Porque você não se abandona.
+272. Porque você se escolhe.
+273. Porque você se respeita.
+274. Porque você se prioriza.
+275. Porque você se valoriza.
+276. Porque você mantém isso.
+277. Porque você não abre mão disso.
+278. Porque você sustenta isso.
+279. Porque você honra isso.
+280. Porque você vive isso.
+
+281. Porque você não é comum.
+282. Porque você é diferente.
+283. Porque você se destaca.
+284. Porque você tem presença.
+285. Porque você marca.
+286. Porque você permanece.
+287. Porque você não passa despercebida.
+288. Porque você é lembrada.
+289. Porque você é notada.
+290. Porque você é única.
+
+291. Porque você não se encaixa no padrão.
+292. Porque você cria o seu.
+293. Porque você não segue multidão.
+294. Porque você tem opinião.
+295. Porque você pensa.
+296. Porque você questiona.
+297. Porque você entende.
+298. Porque você se posiciona.
+299. Porque você não se omite.
+300. Porque você age.
+
+301. Porque você tem valor real.
+302. Porque você não é fachada.
+303. Porque você não é superficial.
+304. Porque você é conteúdo.
+305. Porque você é essência.
+306. Porque você é verdade.
+307. Porque você é consistência.
+308. Porque você é base.
+309. Porque você é estrutura.
+310. Porque você é firmeza.
+
+311. Porque você não quebra fácil.
+312. Porque você resiste.
+313. Porque você se mantém.
+314. Porque você enfrenta.
+315. Porque você suporta.
+316. Porque você não desiste fácil.
+317. Porque você continua.
+318. Porque você permanece.
+319. Porque você segue.
+320. Porque você vence.
+
+321. Porque você tem coragem.
+322. Porque você enfrenta o medo.
+323. Porque você não foge.
+324. Porque você encara.
+325. Porque você se levanta.
+326. Porque você recomeça.
+327. Porque você continua.
+328. Porque você não para.
+329. Porque você segue firme.
+330. Porque você não recua fácil.
+
+331. Porque você sabe amar com maturidade.
+332. Porque você não ama por carência.
+333. Porque você ama por escolha.
+334. Porque você se entrega com consciência.
+335. Porque você respeita o outro.
+336. Porque você não invade.
+337. Porque você não sufoca.
+338. Porque você equilibra.
+339. Porque você entende limites.
+340. Porque você respeita isso.
+
+341. Porque você sabe construir relação.
+342. Porque você soma.
+343. Porque você fortalece.
+344. Porque você contribui.
+345. Porque você agrega valor.
+346. Porque você eleva.
+347. Porque você melhora.
+348. Porque você constrói junto.
+349. Porque você permanece.
+350. Porque você vale a pena.
+
+351. Porque você não complica.
+352. Porque você facilita.
+353. Porque você resolve.
+354. Porque você simplifica.
+355. Porque você entende.
+356. Porque você acolhe.
+357. Porque você respeita.
+358. Porque você constrói.
+359. Porque você soma.
+360. Porque você permanece.
+
+361. Porque você é paz.
+362. Porque você é leveza.
+363. Porque você é equilíbrio.
+364. Porque você é clareza.
+365. Porque você é verdade.
+366. Porque você é firmeza.
+367. Porque você é presença.
+368. Porque você é constância.
+369. Porque você é estabilidade.
+370. Porque você é segurança.
+
+371. Porque você é rara.
+372. Porque você é diferente.
+373. Porque você é única.
+374. Porque você é autêntica.
+375. Porque você é original.
+376. Porque você é verdadeira.
+377. Porque você é completa.
+378. Porque você é suficiente.
+379. Porque você é inteira.
+380. Porque você é forte.
+
+381. Porque você é consciente.
+382. Porque você é madura.
+383. Porque você é centrada.
+384. Porque você é equilibrada.
+385. Porque você é firme.
+386. Porque você é estável.
+387. Porque você é segura.
+388. Porque você é clara.
+389. Porque você é direta.
+390. Porque você é honesta.
+
+391. Porque você é tudo isso sem precisar provar.
+392. Porque você vive isso naturalmente.
+393. Porque você não força nada.
+394. Porque você simplesmente é.
+395. Porque isso já te diferencia.
+396. Porque isso já te destaca.
+397. Porque isso já te define.
+398. Porque isso já mostra quem você é.
+399. Porque isso já é suficiente.
+400. Porque isso já é valor.
+
+401. Porque você mantém isso.
+402. Porque você sustenta isso.
+403. Porque você honra isso.
+404. Porque você vive isso.
+405. Porque você não abandona isso.
+406. Porque você protege isso.
+407. Porque você cuida disso.
+408. Porque você preserva isso.
+409. Porque você fortalece isso.
+410. Porque você continua nisso.
+
+411. Porque você não se perde.
+412. Porque você não se quebra.
+413. Porque você não se abandona.
+414. Porque você não se diminui.
+415. Porque você não se vende.
+416. Porque você não se entrega fácil.
+417. Porque você se mantém.
+418. Porque você se sustenta.
+419. Porque você se respeita.
+420. Porque você se honra.
+
+421. Porque você é mulher de valor.
+422. Porque você é mulher de postura.
+423. Porque você é mulher de presença.
+424. Porque você é mulher de essência.
+425. Porque você é mulher de verdade.
+426. Porque você é mulher de caráter.
+427. Porque você é mulher de nível.
+428. Porque você é mulher de escolha.
+429. Porque você é mulher de construção.
+430. Porque você é mulher de visão.
+
+431. Porque você é diferente de muitas.
+432. Porque você não se encaixa no comum.
+433. Porque você se destaca no simples.
+434. Porque você permanece no essencial.
+435. Porque você constrói o que importa.
+436. Porque você vive com propósito.
+437. Porque você não se perde no superficial.
+438. Porque você mantém o que é real.
+439. Porque você valoriza o que é verdadeiro.
+440. Porque você vive isso.
+
+441. Porque você faz sentido.
+442. Porque você encaixa.
+443. Porque você soma.
+444. Porque você agrega.
+445. Porque você fortalece.
+446. Porque você constrói.
+447. Porque você melhora.
+448. Porque você eleva.
+449. Porque você permanece.
+450. Porque você vale.
+
+451. Porque você não é acaso.
+452. Porque você é escolha.
+453. Porque você é decisão.
+454. Porque você é clareza.
+455. Porque você é certeza.
+456. Porque você é direção.
+457. Porque você é estabilidade.
+458. Porque você é segurança.
+459. Porque você é paz.
+460. Porque você é equilíbrio.
+
+461. Porque você é o tipo de mulher que não se encontra fácil.
+462. Porque você não é comum.
+463. Porque você não é passageira.
+464. Porque você não é qualquer.
+465. Porque você não é substituível.
+466. Porque você tem valor.
+467. Porque você mantém valor.
+468. Porque você sustenta valor.
+469. Porque você vive valor.
+470. Porque você é valor.
+
+471. Porque você faz valer a pena.
+472. Porque você constrói algo sólido.
+473. Porque você não entrega pouco.
+474. Porque você não aceita pouco.
+475. Porque você vive no nível certo.
+476. Porque você se mantém nisso.
+477. Porque você não abaixa isso.
+478. Porque você não negocia isso.
+479. Porque você sustenta isso.
+480. Porque você honra isso.
+
+481. Porque você é presença.
+482. Porque você é verdade.
+483. Porque você é essência.
+484. Porque você é constância.
+485. Porque você é equilíbrio.
+486. Porque você é firmeza.
+487. Porque você é clareza.
+488. Porque você é segurança.
+489. Porque você é paz.
+490. Porque você é valor.
+
+491. Porque você é tudo isso sem esforço.
+492. Porque você é isso naturalmente.
+493. Porque você não precisa provar.
+494. Porque você não precisa mostrar.
+495. Porque você simplesmente é.
+496. Porque isso já te define.
+497. Porque isso já te diferencia.
+498. Porque isso já te posiciona.
+499. Porque isso já é suficiente.
+500. Porque você é Ana, e isso basta.
+`;
+
+
+const listaMotivos = motivosTexto.trim().split("\n");
+const lista = document.getElementById("lista");
+
+let indexMotivo = 0;
+
+function digitarMotivo() {
+
+if (indexMotivo >= listaMotivos.length) return;
+
+const linha = listaMotivos[indexMotivo];
+
+if (linha.trim() !== "") {
+
+const numero = linha.split(".")[0];
+const texto = linha.substring(linha.indexOf(".") + 1);
+
+const div = document.createElement("div");
+div.className = "qualidade";
+
+const titulo = document.createElement("h2");
+titulo.innerText = `Motivo ${numero}`;
+
+const paragrafo = document.createElement("p");
+
+div.appendChild(titulo);
+div.appendChild(paragrafo);
+lista.appendChild(div);
+
+digitarTexto(paragrafo, texto.trim(), 0, () => {
+indexMotivo++;
+setTimeout(digitarMotivo, 10);
+});
+
+} else {
+indexMotivo++;
+digitarMotivo();
+}
+
+}
+
+function digitarTexto(elemento, texto, i, callback) {
+
+if (i < texto.length) {
+elemento.innerHTML += texto.charAt(i);
+setTimeout(() => digitarTexto(elemento, texto, i + 1, callback), 2);
+} else {
+callback();
+}
+
+}
+
+// inicia automático
+digitarMotivo();
+
+function mostrarCarta(){
+document.getElementById("carta").classList.add("aparecer");
+}
+
+</script>
+
+</body>
+</html>
